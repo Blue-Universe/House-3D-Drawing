@@ -1,0 +1,26 @@
+name: house_dwg_drawings
+title: Build 3D models from house DWG drawings
+description: Extract one unit from a house DWG, build verified floor-by-floor and spliced 3D block models from its plans and elevations, and present drawings as PDF and models as HTML, GLB and DXF.
+category: Home
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:4b808cde-ee8d-4c66-8695-04c6fa22241c
+  - message:b432b361-0000-0000-0000-000000000000
+  - message:a4a3842a-0000-0000-0000-000000000000
+  - message:5c524c09-0000-0000-0000-000000000000
+  - message:4a3d5852-0000-0000-0000-000000000000
+  - message:0c6da151-0000-0000-0000-000000000000
+  - message:deeffc57-0000-0000-0000-000000000000
+  - message:463ba67d-0000-0000-0000-000000000000
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next house DWG floor-by-floor 3D tasks inside the window, the first floor is built as an open dollhouse with walls, windows and columns only and shown for checking before the next floor starts, furniture and cabinets are not drawn as walls, openings are measured on opening and frame layers and placed only on exterior walls unless the plan draws them inside, floors are split by finished slab levels, INSERT blocks are expanded, labels and leaders are read before geometry is interpreted, wall bands use square closing with sharp corners, slabs and skins are clipped to drawn faces, pier and baluster counts are verified by zoomed renders at drawn pitch, explicit keep choices are preserved, and reverts restore the earlier build exactly. A window with no relevant DWG task is inconclusive rather than a pass.
+    window_days: 30
+  needs_review: false
+  rationale: The 2026-12-02 floor-by-floor right-unit 1F rebuild produced dozens of screenshot-led user corrections across v1 to v54 that the current skill does not prevent. The user rejected the whole-house model and demanded one open dollhouse floor first, corrected furniture drawn as walls and assumed window heights, caught a disk closing element rounding every wall corner, caught a window height measured from moulding lines instead of opening layers, ordered exact reverts after rejected porch and column changes, proved a drawn band was a drainage channel by its label and leader after it was copied to another terrace, and found a stair hidden in a mirrored INSERT block. The existing skill covers inventory, sample cuts, DIMENSION retention and generic 3D file re-reading, but says nothing about floor-by-floor dollhouse scope, exterior-only window placement, finished-level floor splits, INSERT expansion, label-first geometry reading, square closing, clipping procedural runs to drawn faces, zoomed count verification, preserving explicit keep choices, or exact reverts. This update adds those measured mechanisms to the managed skill while preserving all existing instructions.
+  review_after: 2027-01-01T22:33:12.256302+00:00
+  reviewed_at: 2026-12-02T22:33:12.256302+00:00
+  run_id: sirun_142a55e1fe10443ba9a6dcde12ffe963
