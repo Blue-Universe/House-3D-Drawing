@@ -1,0 +1,5 @@
+name: "house_dwg_drawings"
+title: "Build 3D models from house DWG drawings"
+description: "Extract one unit from a house DWG, build verified floor-by-floor and spliced 3D block models from its plans and elevations, and present drawings as PDF and models as HTML, GLB and DXF."
+category: "Home"
+include_in_prompt: true

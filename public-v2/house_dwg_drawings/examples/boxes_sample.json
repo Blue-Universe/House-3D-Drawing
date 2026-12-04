@@ -1,0 +1,1 @@
+{"boxes":[{"layer":"WALL","max":[4000,200,1000],"min":[0,0,0]},{"layer":"WALL","max":[4000,200,3000],"min":[0,0,2100]},{"layer":"WALL","max":[1500,200,2100],"min":[0,0,1000]},{"layer":"WALL","max":[4000,200,2100],"min":[2500,0,1000]}],"openings":[{"header_above":true,"max":[2500,200,2100],"min":[1500,0,0],"name":"D1-centre-door"}]}
